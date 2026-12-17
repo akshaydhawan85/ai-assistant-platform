@@ -47,7 +47,7 @@ flowchart LR
 | Secret leakage | Indexes skip secret files and redact patterns before storing | Gateway and harness redact outputs again; audit log masks arguments |
 | Over-broad access | Gateway per-client allow/deny; denied tools look non-existent | Knowledge server is read-only and confined to configured folders |
 | Runaway agent or abuse | Harness step/tool/time/token budgets and loop detection | Gateway rate limit and per-call timeout |
-| Malformed or malicious arguments | Harness schema check | Gateway schema check; knowledge server re-validates |
+| Malformed or malicious arguments | Harness schema check | Gateway schema check; the knowledge server turns any remaining bad input into a safe error result |
 | Stolen API key | Per-client keys, stored hashed, rate-limited, revocable by editing config | Audit trail identifies the client |
 
 Redaction and flagging are pattern-based. They reduce risk; they are not a substitute for least-privilege credentials.
