@@ -1,5 +1,7 @@
 # AI Assistant Platform
 
+[![ci](https://github.com/akshaydhawan85/ai-assistant-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/akshaydhawan85/ai-assistant-platform/actions/workflows/ci.yml)
+
 **A small, runnable reference for putting an AI agent in front of company knowledge safely.**
 
 Four independent repositories, each doing one job, wired together with the [Model Context Protocol](https://modelcontextprotocol.io) (MCP):
